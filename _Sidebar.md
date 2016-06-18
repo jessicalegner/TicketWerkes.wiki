@@ -2,6 +2,6 @@
 * [How to Use](How-to-use)
   * [Tickets](Tickets)
   * [Customers](Customers)
-  * [Dashbaord](Dashboard)
+  * [Dashboard](Dashboard)
   * [Search](Search)
   * [Navigation](Navigation)
