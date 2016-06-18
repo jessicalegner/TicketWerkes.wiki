@@ -31,6 +31,8 @@
 3. Enter desired search term
 4. The ticket listing will automatically be filtered by results that match the search term entered
 
+**Note:** See the [Search Section](Search) for more information
+
 ## Edit Existing Ticket
 ### Option 1
 1. Click on `All Tickets` or `New Tickets` in the left navigation menu
