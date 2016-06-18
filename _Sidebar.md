@@ -5,3 +5,4 @@
   * [Dashboard](Dashboard)
   * [Search](Search)
   * [Navigation](Navigation)
+* [FAQ](FAQ)
