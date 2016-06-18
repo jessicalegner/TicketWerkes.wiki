@@ -31,7 +31,7 @@
 4. Enter details in the **Customer Information** pane
 5. Click `Submit`
 
-## Delete Ticket
+## Delete Customer
 1. Click on `All Customers` in the left navigation menu
 2. Search for existing customer, once located
 3. Click on the delete icon ![](https://raw.githubusercontent.com/wiki/jessicalegner/TicketWerkes/images/nav/deleteIcon.png)
