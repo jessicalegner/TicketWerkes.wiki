@@ -8,8 +8,8 @@
   * [Delete Ticket](tickets#delete-ticket)
   * [Generate PDF Invoice for Ticket](tickets#generate-pdf-invoice-for-ticket)
 * [Customers](Customers)
-  * Create new customer
-  * Edit existing customer's information
-  * Search for existing customer
-  * Delete customer
+  * Create New Customer
+  * Edit Existing Customer's Information
+  * Search for Existing Customer
+  * Delete Customer
 * [Dashboard](Dashboard)
