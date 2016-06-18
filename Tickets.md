@@ -1,4 +1,3 @@
-# Tickets
 * [Create Ticket for New Customer](tickets#create-ticket-for-new-customer)
 * [Create Ticket for Existing Customer](tickets#create-ticket-for-existing-customer)
 * [Search for Existing Ticket](tickets#search-for-existing-ticket)
