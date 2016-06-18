@@ -1,4 +1,4 @@
-![](images/TicketWerkes.png)
+
 
 1. [What is TicketWerkes?](#what-is-ticketwerkes)
 2. [What is TicketWerkes for?](#what-is-ticketwerkes-for)
