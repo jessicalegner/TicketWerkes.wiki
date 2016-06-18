@@ -1,1 +1,1 @@
-Welcome to the TicketWerkes wiki!
+![](images/TicketWerkes.png)
