@@ -23,7 +23,7 @@
 3. Enter desired search term
 4. The customer listing will automatically be filtered by results that match the search term entered
 
-**Note:** see the Search Section for more information
+**Note:** See the [Search Section](Search) for more information
 
 ## Edit Existing Customer's Information
 1. Click on `All Customers` in the left navigation menu
