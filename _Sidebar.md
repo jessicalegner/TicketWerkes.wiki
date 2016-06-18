@@ -4,3 +4,4 @@
   * [Customers](Customers)
   * [Dashbaord](Dashboard)
   * [Search](Search)
+  * [Navigation](Navigation)
