@@ -1,5 +1,5 @@
 * [Home](Home)
 * [How to Use](How-to-use)
-  * [Tickets](How-to-Use#tickets)
-  * [Customers](How-to-Use#Customers)
+  * [Tickets](Tickets)
+  * [Customers](Customers)
   * [Dashbaord](Dashboard)
