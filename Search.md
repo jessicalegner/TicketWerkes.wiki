@@ -1,8 +1,9 @@
 #Search
 
 The search feature allows for quick and easy searching across all customers and tickets.
-* Filter Ticket Results
-* Filter Customer Results
+* [Filter Ticket Results](#filter-ticket-results)
+* [Filter Customer Results](#filter-customer-results)
+* [Perform Search](#perform-search)
 
 ## Filter Ticket Results
 The ticket list can be filtered by entering a search term for any of the following fields:
@@ -19,3 +20,8 @@ The ticket list can be filtered by entering a search term for any of the followi
 * Customer Alternative Contact
 * Customer City
 * Customer Zip Code
+
+## Perform Search
+2. Locate the search box in the upper right of the ticket or customer list display pane ![](https://raw.githubusercontent.com/wiki/jessicalegner/TicketWerkes/images/searchBox.png)
+3. Enter desired search term
+4. The ticket or customer listing will automatically be filtered by results that match the search term entered
