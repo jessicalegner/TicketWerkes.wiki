@@ -1,4 +1,3 @@
-# Customers
 * [Create New Customer](customers#create-new-customer)
 * [Search for Existing Customer](customers#search-for-existing-customer)
 * [Edit Existing Customer's Information](customers#edit-existing-customers-information)
