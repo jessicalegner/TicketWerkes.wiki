@@ -1,6 +1,9 @@
 # Navigation
 The left navigation menu provides quick and easy access to the functions and features of TicketWerkes.
 
+## Dashboard
+This page displays a dynamic dashboard, which allows the user to monitor important business related statistics in real-time.
+
 ## Tickets
 ### All Tickets
 This page displays a listing of all the tickets, which can then be filtered by the search box.
