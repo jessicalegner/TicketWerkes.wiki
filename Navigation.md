@@ -1,4 +1,3 @@
-# Navigation
 The left navigation menu provides quick and easy access to the functions and features of TicketWerkes.
 
 ## Dashboard
