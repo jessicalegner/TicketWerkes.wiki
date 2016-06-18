@@ -1,4 +1,4 @@
-![](images/TicketWerkes.png)
+![](https://raw.githubusercontent.com/wiki/jessicalegner/TicketWerkes/images/logo.png)
 
 1. [What is TicketWerkes?](#what-is-ticketwerkes)
 2. [What is TicketWerkes for?](#what-is-ticketwerkes-for)
