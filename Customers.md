@@ -22,6 +22,7 @@
 2. Locate the search box in the upper right of the ticket list display pane ![](https://raw.githubusercontent.com/wiki/jessicalegner/TicketWerkes/images/searchBox.png)
 3. Enter desired search term
 4. The customer listing will automatically be filtered by results that match the search term entered
+
 **Note:** see the Search Section for more information
 
 ## Edit Existing Customer's Information
