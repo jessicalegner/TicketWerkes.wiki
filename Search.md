@@ -1,5 +1,3 @@
-#Search
-
 The search feature allows for quick and easy searching across all customers and tickets.
 * [Filter Ticket Results](#filter-ticket-results)
 * [Filter Customer Results](#filter-customer-results)
