@@ -1,5 +1,4 @@
-
-
+![](images/TicketWerkes)
 1. [What is TicketWerkes?](#what-is-ticketwerkes)
 2. [What is TicketWerkes for?](#what-is-ticketwerkes-for)
 3. [What problem does TicketWerkes solve?](#what-problem-does-ticketwerkes-solve)
