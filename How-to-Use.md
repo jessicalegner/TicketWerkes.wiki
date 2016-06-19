@@ -13,3 +13,5 @@
   * [Edit Existing Customer's Information](customers#edit-existing-customers-information)
   * [Delete Customer](customers#delete-customer)
 * [Dashboard](Dashboard)
+* [Navigation](Navigation)
+* [Search](Search)
