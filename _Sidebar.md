@@ -3,6 +3,6 @@
   * [Tickets](Tickets)
   * [Customers](Customers)
   * [Dashboard](Dashboard)
-  * [Search](Search)
   * [Navigation](Navigation)
+  * [Search](Search)
 * [FAQ](FAQ)
