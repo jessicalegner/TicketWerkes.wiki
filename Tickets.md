@@ -62,6 +62,8 @@
 3. Click on the delete icon ![](https://raw.githubusercontent.com/wiki/jessicalegner/TicketWerkes/images/nav/deleteIcon.png)
 
 ## Generate PDF Invoice for Ticket
+[How-to Video: Generate PDF Invoice](https://youtu.be/opt9e1_Qioo)
+
 1. Click on `All Tickets` or `New Tickets` in the left navigation menu
 2. Search for existing ticket, once located
 3. Click on the print icon ![](https://raw.githubusercontent.com/wiki/jessicalegner/TicketWerkes/images/nav/printIcon.png)
