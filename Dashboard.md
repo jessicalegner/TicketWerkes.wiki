@@ -1,3 +1,5 @@
+[How-to Video: Dashboard](https://youtu.be/xmLnVtHLRMk)
+
 The TicketWerkes dynamic dashboard allows the user to monitor important business related statistics in real-time.
 
 Some examples of available charts include:
