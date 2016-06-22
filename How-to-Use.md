@@ -1,4 +1,4 @@
-[All How-to Videos](https://www.youtube.com/playlist?list=PLWgepoSIqweSYlkmTibJ-0Ik7fbJisCKy)
+[How-to Videos Playlist](https://www.youtube.com/playlist?list=PLWgepoSIqweSYlkmTibJ-0Ik7fbJisCKy)
 
 * [Tickets](Tickets)
   * [Create Ticket for New Customer](tickets#create-ticket-for-new-customer)
