@@ -4,6 +4,8 @@
 * [Delete Customer](customers#delete-customer)
 
 ## Create New Customer
+[How-to Video: Create Customer](https://youtu.be/pgmc86iLPjE)
+
 ### Option 1
 1. Click on `Create Customer` in the left navigation menu
 2. Enter details in the **Customer Information** pane
