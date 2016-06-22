@@ -19,6 +19,8 @@
 
 
 ## Search for Existing Customer
+[How-to Video: Search](https://youtu.be/BBAxh6Ew7QY)
+
 1. Click on `All Customers` in the left navigation menu
 2. Locate the search box in the upper right of the ticket list display pane ![](https://raw.githubusercontent.com/wiki/jessicalegner/TicketWerkes/images/searchBox.png)
 3. Enter desired search term
