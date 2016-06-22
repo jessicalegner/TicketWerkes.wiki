@@ -1,4 +1,4 @@
-[Video How-to: Search](https://youtu.be/BBAxh6Ew7QY)
+[How-to Video: Search](https://youtu.be/BBAxh6Ew7QY)
 
 The search feature allows for quick and easy searching across all customers and tickets.
 * [Filter Ticket Results](#filter-ticket-results)
