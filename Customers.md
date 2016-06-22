@@ -25,6 +25,8 @@
 **Note:** See the [Search Section](Search) for more information
 
 ## Edit Existing Customer's Information
+[How-to Video: Edit Customer](https://youtu.be/R-RDM7D25Q0)
+
 1. Click on `All Customers` in the left navigation menu
 2. Search for existing customer, once located
 3. Click on the edit icon ![](https://raw.githubusercontent.com/wiki/jessicalegner/TicketWerkes/images/nav/editIcon.png)
