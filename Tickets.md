@@ -6,6 +6,8 @@
 * [Generate PDF Invoice for Ticket](tickets#generate-pdf-invoice-for-ticket)
 
 ## Create Ticket for New Customer
+[How-to Video: Create Ticket](https://youtu.be/WxTWfMNWSpU)
+
 ### Option 1
 1. Click on `Create Ticket` in the left navigation menu
 2. Enter details in the **Customer Information** and **Device Information** panes
@@ -18,6 +20,8 @@
 4. Click `Submit`
 
 ## Create Ticket for Existing Customer
+[How-to Video: Create Ticket](https://youtu.be/WxTWfMNWSpU)
+
 1. Click on `All Customers` in the left navigation menu
 2. Search for existing customer, once located
 3. Click on the ticket icon ![](https://raw.githubusercontent.com/wiki/jessicalegner/TicketWerkes/images/nav/ticketIcon.png)
@@ -33,6 +37,8 @@
 **Note:** See the [Search Section](Search) for more information
 
 ## Edit Existing Ticket
+[How-to Video: Edit Ticket](https://youtu.be/yVi3geBUaC4)
+
 ### Option 1
 1. Click on `All Tickets` or `New Tickets` in the left navigation menu
 2. Search for existing ticket, once located
@@ -49,6 +55,8 @@
 6. Click `Submit`
 
 ## Delete Ticket
+[How-to Video: Delete Customer](https://youtu.be/oNFsj7VFAIU)
+
 1. Click on `All Tickets` or `New Tickets` in the left navigation menu
 2. Search for existing ticket, once located
 3. Click on the delete icon ![](https://raw.githubusercontent.com/wiki/jessicalegner/TicketWerkes/images/nav/deleteIcon.png)
