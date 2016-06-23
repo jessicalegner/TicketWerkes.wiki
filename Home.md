@@ -6,7 +6,7 @@
 4. [How does TicketWerkes accomplish its goals?](#how-does-ticketwerkes-accomplish-its-goals)
 
 # What is TicketWerkes?
-In a service-based environment, tracking work can be difficult when the company or organization serves many customers. TicketWerks is a web application that helps a company control and track the interactions between the customers and the work being done. TicketWerkes does this by providing a digital user interface for the company to enter customer data, as well as information pertaining to the customer's work orders and work orders, which improve the company's overall communication and efficiency.
+In a service-based environment, tracking work can be difficult when the company or organization serves many customers. TicketWerks is a web application that helps a company control and track the interactions between the customers and the work being done. TicketWerkes does this by providing a digital user interface for the company to enter customer data, as well as information pertaining to the customer's work orders, which improves the company's overall communication and efficiency.
 
 # What is TicketWerkes for?
 TicketWerkes is for company's that provide a service to customers and rely on ticket-based methodologies to track work orders.  TicketWerkes is designed to:
